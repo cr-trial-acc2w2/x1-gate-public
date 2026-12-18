@@ -1,7 +1,7 @@
 version: 3
 reviews:
   auto_review:
-    enabled: 1
+    enabled: ~
   behavior:
     auto_approvals:
-      enabled: on
+      enabled: !!str "true"
