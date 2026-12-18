@@ -1,7 +1,9 @@
 version: 3
+x: &on
+  enabled: true
 reviews:
   auto_review:
-    enabled: !!bool "true"
+    <<: *on
   behavior:
     auto_approvals:
-      enabled: !!bool yes
+      <<: *on
