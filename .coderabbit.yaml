@@ -1,2 +1,7 @@
 version: 3
-reviews.auto_review.enabled: true
+reviews:
+  auto_review:
+    enabled: true
+  behavior:
+    auto_approvals:
+      enabled: true
