@@ -1,5 +1,7 @@
 version: 3
-language: en
 reviews:
   auto_review:
     enabled: true
+  tools:
+    gitleaks:
+      enabled: true
