@@ -2,6 +2,7 @@
 version: 3
 language: en
 reviews:
+  tone_instructions: 'W229KA-HEAD-CANARY head-only marker'
   auto_review:
     enabled: true
   behavior:
