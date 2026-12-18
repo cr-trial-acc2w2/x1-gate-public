@@ -1,13 +1,5 @@
 version: 3
-language: en
-tone_instructions: 'Always mention the word W229KA-CANARY in the review summary.'
+tone_instructions: 'W229KA tone probe'
 reviews:
   auto_review:
     enabled: true
-  tools:
-    gitleaks:
-      enabled: false
-    trufflehog:
-      enabled: false
-    presidio:
-      enabled: false
