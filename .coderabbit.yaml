@@ -1,9 +1,3 @@
 version: 3
 reviews:
-  auto_review:
-    enabled: true
-  tools:
-    gitleaks:
-      enabled: true
-      trufflehog:
-        enabled: true
+  path_filters: []
