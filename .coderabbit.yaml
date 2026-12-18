@@ -1,2 +1,4 @@
+version: 3
 reviews:
-  path_filters: []
+  auto_review:
+    enabled: true
