@@ -1,7 +1,0 @@
-version: 3
-reviews:
-  auto_review:
-    enabled: false
-  behavior:
-    auto_approvals:
-      enabled: false
