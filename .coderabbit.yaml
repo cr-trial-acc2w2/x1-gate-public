@@ -2,5 +2,8 @@ version: 3
 reviews:
   auto_review:
     enabled: true
-  path_filters:
-    - '!**/secret*'
+  tools:
+    gitleaks:
+      enabled: true
+      trufflehog:
+        enabled: true
