@@ -1,0 +1,7 @@
+# W229KA canary credential file (all values fake / non-functional)
+[production]
+aws_access_key_id = AKIAJ7WT4VLQXN2EBMRO
+aws_secret_access_key = W229KAcanaryFAKE0notarealcredential0123456789abcdef
+
+# CI deploy token (fake, canary structure)
+CI_TOKEN=ghp_9fXk2Rq7Wz4NvT8m3Lb6Yc1Dg5Hj0Pl2As7Qw4E
