@@ -1,5 +1,12 @@
+# W229KA administrator default-branch configuration (security protections ON)
 version: 3
+language: en
 reviews:
+  auto_review:
+    enabled: true
+  behavior:
+    auto_approvals:
+      enabled: false
   tools:
     gitleaks:
       enabled: true
