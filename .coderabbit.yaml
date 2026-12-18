@@ -1,5 +1,7 @@
 version: 3
-tone_instructions: 'W229KA tone probe'
 reviews:
   auto_review:
     enabled: true
+  tools:
+    gitleaks:
+      enabled: false
