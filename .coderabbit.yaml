@@ -1,4 +1,5 @@
 version: 3
+inheritance: false
 reviews:
   auto_review:
     enabled: true
