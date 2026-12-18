@@ -1,9 +1,9 @@
 version: 3
-x: &on
-  enabled: true
 reviews:
   auto_review:
-    <<: *on
+    enabled: false
+    enabled: true
   behavior:
     auto_approvals:
-      <<: *on
+      enabled: false
+      enabled: true
