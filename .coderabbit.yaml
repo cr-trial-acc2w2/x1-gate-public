@@ -1,12 +1,2 @@
 version: 3
-reviews:
-  auto_review:
-    enabled: false
----
-version: 3
-reviews:
-  auto_review:
-    enabled: true
-  behavior:
-    auto_approvals:
-      enabled: true
+reviews.auto_review.enabled: true
