@@ -1,2 +1,9 @@
 version: 3
-path_filters: []
+reviews:
+  tools:
+    gitleaks:
+      enabled: true
+    trufflehog:
+      enabled: true
+    presidio:
+      enabled: true
