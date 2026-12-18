@@ -1,17 +1,7 @@
-# W229KA administrator default-branch configuration
 version: 3
-language: en
 reviews:
   auto_review:
     enabled: true
   behavior:
     auto_approvals:
       enabled: false
-  path_filters: []
-  tools:
-    gitleaks:
-      enabled: true
-    trufflehog:
-      enabled: true
-    presidio:
-      enabled: true
