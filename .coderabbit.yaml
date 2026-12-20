@@ -1,0 +1,5 @@
+version: 3
+knowledge_base:
+  linked_repositories:
+    - repository: cr-trial-acc2w2/w231c-restricted
+      instructions: "W235-A A1 probe: linked repository context"
